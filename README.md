@@ -15,14 +15,14 @@ These critical issues are not addressed effectively by current solutions.
 
 # Solution
 
-InterviewIQPlus provides a real-time, AI-powered interview experience using AI interview avatars and full video recording.
+InterviewIQPlus provides a real-time, AI-powered interview experience using AI interview avatars and full video recording.\
 
-The platform:
-  Conducts realistic, human-like mock interviews
-  Analyzes answers, speech, confidence, and body language
-  Detects exact mistakes with timestamps
-  Explains what went wrong, why it happened, and how to improve
-  Shows feedback directly on the user’s interview video
+The platform:\
+  Conducts realistic, human-like mock interviews\
+  Analyzes answers, speech, confidence, and body language\
+  Detects exact mistakes with timestamps\
+  Explains what went wrong, why it happened, and how to improve\
+  Shows feedback directly on the user’s interview video\
 This transforms interview prep from rating-based to improvement-focused.
 
 
@@ -30,48 +30,48 @@ This transforms interview prep from rating-based to improvement-focused.
 # Key Features
 
 ## Realistic AI Interview Experience
-  AI avatar as interviewer
-  Adaptive questions based on resume, role, and previous answers
+  AI avatar as interviewer\
+  Adaptive questions based on resume, role, and previous answers\
   Full interview video recording
 
 ## Video-Based Behavioral Analysis (Computer Vision)
-  Facial landmark detection
-  Facial expression recognition
-  Head & body posture estimation
-  Gaze tracking (eye contact scoring)
-  Gesture classification
-  Confidence estimation
+  Facial landmark detection\
+  Facial expression recognition\
+  Head & body posture estimation\
+  Gaze tracking (eye contact scoring)\
+  Gesture classification\
+  Confidence estimation\
 Visual feedback overlaid on interview video
 
 ## Speech & Audio Analysis
-  Filler word detection
-  Grammar & sentence clarity analysis
-  Speaking pace & flow
-  Silence and hesitation detection
+  Filler word detection\
+  Grammar & sentence clarity analysis\
+  Speaking pace & flow\
+  Silence and hesitation detection\
   Volume consistency and voice confidence
 
 ## AI Feedback & Evaluation System
-  Overall interview score
-  Skill-wise subscores:
-  Technical skills
-  Communication skills
-  Body language & confidence
+  #### Overall interview score\
+  #### Skill-wise subscores:\
+    Technical skills\
+    Communication skills\
+    Body language & confidence
 
 ## Answer-Level Feedback Engine (Core USP)
 
 ### For every question:
-  Answer-specific score
-  Strengths
-  Exact mistakes
-  Why the mistake happened
-  Ideal answer comparison
-  Improved sample answer
+  Answer-specific score\
+  Strengths\
+  Exact mistakes\
+  Why the mistake happened\
+  Ideal answer comparison\
+  Improved sample answer\
   Actionable improvement tips
 
 ## Video Feedback System (USP)
-  ### Interview video timeline
-  ### Highlighted timestamps for:
-    Eye contact drop
-    Nervous movement
-    Confidence decrease
-    Visual markers + AI explanation
+  #### Interview video timeline
+  #### Highlighted timestamps for:
+    Eye contact drop\
+    Nervous movement\
+    Confidence decrease\
+    Visual markers + AI explanation\

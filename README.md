@@ -51,11 +51,11 @@ Visual feedback overlaid on interview video
   Volume consistency and voice confidence
 
 ## AI Feedback & Evaluation System
-  #### Overall interview score\
-  #### Skill-wise subscores:\
-    Technical skills\
-    Communication skills\
-    Body language & confidence
+  #### Overall interview score
+  #### Skill-wise subscores:
+  Technical skills\
+  Communication skills\
+  Body language & confidence
 
 ## Answer-Level Feedback Engine (Core USP)
 
@@ -71,7 +71,7 @@ Visual feedback overlaid on interview video
 ## Video Feedback System (USP)
   #### Interview video timeline
   #### Highlighted timestamps for:
-    Eye contact drop\
-    Nervous movement\
-    Confidence decrease\
-    Visual markers + AI explanation\
+  Eye contact drop\
+  Nervous movement\
+  Confidence decrease\
+  Visual markers + AI explanation

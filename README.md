@@ -7,6 +7,7 @@ Existing interview preparation platforms provide only scores, ratings, or generi
 
 Candidates fail interviews not due to lack of knowledge alone, but because of:
   Poor eye contact and body language
+  
   Low confidence and nervous movements
   Unclear answers and weak communication
   Lack of realistic interview practice

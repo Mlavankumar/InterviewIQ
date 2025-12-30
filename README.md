@@ -6,11 +6,10 @@ AI-driven, realistic interview simulation platform that delivers deep, video-bas
 Existing interview preparation platforms provide only scores, ratings, or generic feedback, which do not help candidates understand where exactly they went wrong, why the mistake happened, or how to correct it.
 
 Candidates fail interviews not due to lack of knowledge alone, but because of:
-  Poor eye contact and body language
-  
-  Low confidence and nervous movements
-  Unclear answers and weak communication
-  Lack of realistic interview practice
+  Poor eye contact and body language\
+  Low confidence and nervous movements\
+  Unclear answers and weak communication\
+  Lack of realistic interview practice\
 These critical issues are not addressed effectively by current solutions.
 
 

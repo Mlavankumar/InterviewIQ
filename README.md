@@ -1,6 +1,6 @@
-# INTERVUE — AI-Powered Interview Practice Platform
+# InterviewIQPlus — AI-Powered Interview Practice Platform
 
-INTERVUE is a full-stack AI interview practice platform that helps candidates prepare for technical and role-specific interviews. It combines resume-aware question generation, voice-based interaction, adaptive follow-up questions, and AI-generated feedback to create a personalized interview experience.
+InterviewIQPlus is a full-stack AI interview practice platform that helps candidates prepare for technical and role-specific interviews. It combines resume-aware question generation, voice-based interaction, adaptive follow-up questions, and AI-generated feedback to create a personalized interview experience.
 
 Unlike traditional interview practice tools that follow a fixed list of questions, INTERVUE is designed to explore a candidate's answers and ask relevant follow-up questions.
 

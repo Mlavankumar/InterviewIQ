@@ -1,0 +1,132 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(cuid())
+  email         String   @unique
+  passwordHash  String
+  createdAt     DateTime @default(now())
+
+  resumes       Resume[]
+  profile       CandidateProfile?
+  interviews    Interview[]
+}
+
+model Resume {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+  fileName    String
+  rawText     String
+  createdAt   DateTime @default(now())
+
+  @@index([userId])
+}
+
+model CandidateProfile {
+  id              String   @id @default(cuid())
+  userId          String   @unique
+  user            User     @relation(fields: [userId], references: [id])
+  name            String?
+  summary         String?
+  educationJson   String   @default("[]")
+  experienceJson  String   @default("[]")
+  skillsJson      String   @default("[]")
+  projectsJson    String   @default("[]")
+  certsJson       String   @default("[]")
+  updatedAt       DateTime @updatedAt
+}
+
+model Interview {
+  id                  String   @id @default(cuid())
+  userId              String
+  user                User     @relation(fields: [userId], references: [id])
+  targetRole          String
+  experienceLevel     String
+  // Constrained in application code to lib/interviewModes.ts INTERVIEW_MODES.
+  // SQLite has no native enum; validation happens at the API boundary with Zod
+  // and legacy values are mapped by coerceInterviewMode().
+  interviewType       String
+  // BEGINNER | INTERMEDIATE | ADVANCED
+  difficulty          String   @default("INTERMEDIATE")
+  durationMinutes     Int      @default(30)
+  targetQuestionCount Int      @default(10)
+
+  status              String   @default("CREATED") // CREATED | IN_PROGRESS | COMPLETED
+  currentCompetency   String?
+  questionNumber      Int      @default(0)
+  mainQuestionsAsked  Int      @default(0)
+  followUpsAsked      Int      @default(0)
+  followUpsForCurrent Int      @default(0)
+  competenciesCoveredJson String @default("[]")
+
+  planJson            String?  // InterviewPlan JSON
+
+  startedAt           DateTime?
+  completedAt         DateTime?
+  createdAt           DateTime @default(now())
+
+  questions           InterviewQuestion[]
+  feedback            InterviewFeedback?
+
+  @@index([userId])
+  @@index([userId, status])
+}
+
+model InterviewQuestion {
+  id            String   @id @default(cuid())
+  interviewId   String
+  interview     Interview @relation(fields: [interviewId], references: [id])
+  competency    String
+  type          String    // MAIN | FOLLOW_UP
+  text          String
+  reason        String?
+  orderIndex    Int
+  createdAt     DateTime @default(now())
+
+  answer        InterviewAnswer?
+
+  @@index([interviewId])
+  @@index([interviewId, orderIndex])
+}
+
+model InterviewAnswer {
+  id            String   @id @default(cuid())
+  questionId    String   @unique
+  question      InterviewQuestion @relation(fields: [questionId], references: [id])
+  text          String
+  analysisJson  String   // AnswerAnalysis JSON
+  createdAt     DateTime @default(now())
+}
+
+model InterviewFeedback {
+  id                  String   @id @default(cuid())
+  interviewId         String   @unique
+  interview           Interview @relation(fields: [interviewId], references: [id])
+  overallScore         Int
+  categoriesJson        String
+  strengthsJson         String
+  weaknessesJson        String
+  questionFeedbackJson  String
+  learningRecommendationsJson String
+
+  // Provenance of this report.
+  //
+  // "ai"        - written by the configured model.
+  // "heuristic" - the model was unavailable; assembled locally from stored
+  //               per-answer analyses. No model-written reference answers.
+  // "mock"      - AI_PROVIDER=mock. Development only.
+  //
+  // Persisted so a degraded report can never be displayed as a real AI
+  // evaluation, including when it is re-opened from history much later.
+  source               String   @default("ai")
+  degradedReason       String?
+
+  createdAt            DateTime @default(now())
+}

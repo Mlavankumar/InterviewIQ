@@ -176,9 +176,27 @@ Run `npm test` if a test script is configured in `package.json`.
 - Enhanced voice interaction and turn-taking.
 - Production deployment and monitoring.
 
+
+## 🌍 Open Source
+
+InterviewIQ is an open-source project built to make AI-powered interview preparation more accessible to everyone. The project is developed with a focus on transparency, continuous improvement, and community collaboration.
+
+We welcome developers, contributors, and enthusiasts to explore the codebase, suggest improvements, report issues, and contribute to making InterviewIQ better.
+
 ## 🤝 Contributing
 
-Suggestions, bug reports, and contributions are welcome. Remove credentials and personal information before sharing logs or reporting issues.
+Contributions from the open-source community are welcome!
+
+You can contribute by:
+- Reporting bugs and suggesting new features.
+- Improving existing functionality and user experience.
+- Enhancing AI-powered interview capabilities.
+- Improving documentation.
+- Submitting pull requests with bug fixes and enhancements.
+
+Feel free to fork the repository, create a new branch, make your changes, and submit a pull request.
+
+Please ensure that credentials, API keys, and personal information are never included in contributions.
 
 ## 📄 License
 
